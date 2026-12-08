@@ -2,28 +2,28 @@
 class Bias < Formula
   desc "Command-line interface for the Bias payments API"
   homepage "https://biaspay.com/docs"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiasPay/cli/releases/download/v0.3.1/bias-aarch64-apple-darwin.tar.gz"
-      sha256 "fad47c5a0043d97067c6bea80e721f9bafe4839793e552690bfaa0e6c28e7201"
+      url "https://github.com/BiasPay/cli/releases/download/v0.3.2/bias-aarch64-apple-darwin.tar.gz"
+      sha256 "6e9bbc081eb41d14f0d82a667477d52019734e8dc140981d909fb61e2f51947c"
     end
     on_intel do
-      url "https://github.com/BiasPay/cli/releases/download/v0.3.1/bias-x86_64-apple-darwin.tar.gz"
-      sha256 "76ed4adc74b5803052d2ce291abd9a174f740e7bc478ea63a5291ef50d87b996"
+      url "https://github.com/BiasPay/cli/releases/download/v0.3.2/bias-x86_64-apple-darwin.tar.gz"
+      sha256 "55ba7195697ce2aaa3896c131cdcf6d6f4d19730fdd009a15dd0e1de5550dbc6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiasPay/cli/releases/download/v0.3.1/bias-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1d1e6be0f06712b706d59ddca1a00a9b2cfc55f46d707dbdcd95f1820cb8a312"
+      url "https://github.com/BiasPay/cli/releases/download/v0.3.2/bias-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cc4ce90a30e0b9f1d217d7435a5a46071d962d461dfbe6116e5483e92ddec5df"
     end
     on_intel do
-      url "https://github.com/BiasPay/cli/releases/download/v0.3.1/bias-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8a5fc6cfd488dc9d22e57be2f8caff54d3bfd4866a8a9aff70179893e70ab9ba"
+      url "https://github.com/BiasPay/cli/releases/download/v0.3.2/bias-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "149a7636bd147de0f3d4a10b4cf2f483d187dae7bffafd08e7a985047d7455f3"
     end
   end
 
